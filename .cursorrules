@@ -1,0 +1,33 @@
+# Cursor Rules
+
+## Code Style
+- Use TypeScript strict mode for all .ts/.tsx files
+- Prefer functional components with hooks over class components
+- Use named exports over default exports
+- Keep files under 300 lines; split if larger
+
+## Conventions
+- File naming: kebab-case for files, PascalCase for components
+- Use absolute imports with @ alias for src/
+- Colocate tests with source files (*.test.ts)
+
+## Architecture
+- Components: src/components/
+- Pages/Routes: src/pages/
+- Hooks: src/hooks/
+- Utils: src/lib/
+- Types: src/types/
+- API: src/api/
+
+## Do NOT
+- Add comments explaining obvious code
+- Create abstractions for single-use cases
+- Use any type (use unknown if truly needed)
+- Refactor code unless explicitly asked
+- Add features beyond what was requested
+
+## Preferences
+- Tailwind for styling
+- Zustand for state (no Redux)
+- React Query for server state
+- Zod for validation
